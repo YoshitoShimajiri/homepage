@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yoshitoshimajiri.github.io/homepage/sitemap.xml
